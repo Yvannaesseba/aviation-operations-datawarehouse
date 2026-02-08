@@ -1,0 +1,29 @@
+# Data files
+data/raw/
+data/cleaned/
+data/merged/
+*.csv
+
+# Output files
+results/
+outputs/
+DI_Results/
+
+# Tableau files
+*.twb
+*.twbx
+*.hyper
+Logs/
+*.log
+
+# R files
+.Rhistory
+.RData
+.Rproj.user
+*.Rproj
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
